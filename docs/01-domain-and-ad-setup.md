@@ -1,8 +1,3 @@
----
-
-### 2. Documentation Files (`docs/`)
-
-#### `docs/01-domain-and-ad-setup.md`
 ```markdown
 # Module 01: Core Active Directory & Domain Setup
 
