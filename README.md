@@ -64,16 +64,19 @@ windows-server-ad-homelab/
 * **Documentation:** 
 * **Verification:**
 
-![ADUC OU Structure] <img width="2752" height="1536" alt="01-aduc-ou-structure png" src="https://github.com/user-attachments/assets/6ba3d23a-f548-4cdb-8f7b-e5bae980094f" />
+[ADUC OU Structure]
+<img width="2752" height="1536" alt="01-aduc-ou-structure png" src="https://github.com/user-attachments/assets/6ba3d23a-f548-4cdb-8f7b-e5bae980094f" />
 
 ### 2. Group Policy Deployment & Endpoint Hardening
 * **Objective:** Link targeted GPOs to specific OUs to enforce workstation restrictions (blocking Control Panel access and removable storage) without impacting administrative accounts.
 * **Documentation:** 
 * **Verification:**
 
-![GPMC Linked GPOs] <img width="2752" height="1536" alt="02-gpmc-linked-gpos png" src="https://github.com/user-attachments/assets/b167326b-e0bf-4cb3-823a-325e4b026048" />
+[GPMC Linked GPOs]
+<img width="2752" height="1536" alt="02-gpmc-linked-gpos png" src="https://github.com/user-attachments/assets/b167326b-e0bf-4cb3-823a-325e4b026048" />
 
-![GPO Control Panel Block]<img width="2752" height="1536" alt="03-gpo-control-panel-block png" src="https://github.com/user-attachments/assets/6031c129-1e4f-464a-a73b-88758f24a2c3" />
+[GPO Control Panel Block]
+<img width="2752" height="1536" alt="03-gpo-control-panel-block png" src="https://github.com/user-attachments/assets/6031c129-1e4f-464a-a73b-88758f24a2c3" />
 
 
 ### 3. File Services, Automated Drive Mapping & FSRM Governance
@@ -81,9 +84,11 @@ windows-server-ad-homelab/
 * **Documentation:** 
 * **Verification:**
 
-![File Sharing & File Server Resource Manager] <img width="2752" height="1536" alt="File Sharing   File Server Resource Manager" src="https://github.com/user-attachments/assets/5eec16b8-7962-4a65-be2e-e6475eb1db30" />
+[File Sharing & File Server Resource Manager]
+<img width="2752" height="1536" alt="File Sharing   File Server Resource Manager" src="https://github.com/user-attachments/assets/5eec16b8-7962-4a65-be2e-e6475eb1db30" />
 
-![FSRM Quota & Screening]<img width="2752" height="1536" alt="04-fsrm-quota-screening png" src="https://github.com/user-attachments/assets/861b09df-a2b6-4a06-9bfe-c16a8e66a785" />
+[FSRM Quota & Screening]
+<img width="2752" height="1536" alt="04-fsrm-quota-screening png" src="https://github.com/user-attachments/assets/861b09df-a2b6-4a06-9bfe-c16a8e66a785" />
 
 
 ### 4. Security Hardening & Fine-Grained Password Policies (PSOs)
@@ -91,16 +96,20 @@ windows-server-ad-homelab/
 * **Documentation:**
 * **Verification:**
 
-![Account Lockout Verification on Client] <img width="512" height="286" alt="Account Lockout Verification on Client" src="https://github.com/user-attachments/assets/91ea96b1-5080-4cf3-b5a5-f0b4420730e1" />
+[Account Lockout Verification on Client]
+<img width="512" height="286" alt="Account Lockout Verification on Client" src="https://github.com/user-attachments/assets/91ea96b1-5080-4cf3-b5a5-f0b4420730e1" />
 
-![ADAC Fine-Grained PSO] <img width="2752" height="1536" alt="05-adac-fine-grained-pso png" src="https://github.com/user-attachments/assets/f69f35e0-bb10-47a1-b1d6-dd08c8f943fa" />
+[ADAC Fine-Grained PSO]
+<img width="2752" height="1536" alt="05-adac-fine-grained-pso png" src="https://github.com/user-attachments/assets/f69f35e0-bb10-47a1-b1d6-dd08c8f943fa" />
 
 ### 5. Service Accounts & Unattended Kiosk Terminal Setup
 * **Objective:** Isolate non-human service accounts in a dedicated OU, configure Sysinternals Autologon for unattended kiosk operation, and enforce `Deny log on locally` User Rights Assignments for unauthorized employees.
 * **Documentation:** 
 * **Verification:**
-![Sysinternals AutoLogon & Interacative Logon Restriction] <img width="2752" height="1536" alt="05-Sysinternals-Autologon-Interactive-Logon-Restriction" src="https://github.com/user-attachments/assets/2cdd9bb4-8473-4703-b0c0-e5d8e8be79a5" />
-![Kiosk Logon Denied] <img width="2752" height="1536" alt="06-kiosk-logon-denied png" src="https://github.com/user-attachments/assets/705b26d0-4917-41d6-98a4-e0a2607c9b7b" />
+[Sysinternals AutoLogon & Interacative Logon Restriction]
+<img width="2752" height="1536" alt="05-Sysinternals-Autologon-Interactive-Logon-Restriction" src="https://github.com/user-attachments/assets/2cdd9bb4-8473-4703-b0c0-e5d8e8be79a5" />
+[Kiosk Logon Denied]
+<img width="2752" height="1536" alt="06-kiosk-logon-denied png" src="https://github.com/user-attachments/assets/705b26d0-4917-41d6-98a4-e0a2607c9b7b" />
 
 
 ### 6. Advanced NTFS Permissions & Inheritance Isolation
@@ -108,9 +117,11 @@ windows-server-ad-homelab/
 * **Documentation:** 
 * **Verification:**
 
-![Advanced NTFS Permissions & Inheritance Isolation] <img width="2752" height="1536" alt="07 1-advanced-ntfs-permissions-Inheritance-Isolation png" src="https://github.com/user-attachments/assets/835bac38-7a28-47b4-a794-5cc9ed1e1133" />
+[Advanced NTFS Permissions & Inheritance Isolation]
+<img width="2752" height="1536" alt="07 1-advanced-ntfs-permissions-Inheritance-Isolation png" src="https://github.com/user-attachments/assets/835bac38-7a28-47b4-a794-5cc9ed1e1133" />
 
-![NTFS Explicit Deny] <img width="2752" height="1536" alt="07-ntfs-explicit-deny png" src="https://github.com/user-attachments/assets/60a38eb3-128b-4c76-a962-331a6c49412d" />
+[NTFS Explicit Deny]
+<img width="2752" height="1536" alt="07-ntfs-explicit-deny png" src="https://github.com/user-attachments/assets/60a38eb3-128b-4c76-a962-331a6c49412d" />
 
 
 ---
