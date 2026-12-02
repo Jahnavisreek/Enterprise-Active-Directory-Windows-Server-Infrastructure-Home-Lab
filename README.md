@@ -101,6 +101,7 @@ windows-server-ad-homelab/
 * **Verification:**
 
 **Account Lockout Verification on Client**
+
 <img width="512" height="286" alt="Account Lockout Verification on Client" src="https://github.com/user-attachments/assets/91ea96b1-5080-4cf3-b5a5-f0b4420730e1" />
 
 **ADAC Fine-Grained PSO**
