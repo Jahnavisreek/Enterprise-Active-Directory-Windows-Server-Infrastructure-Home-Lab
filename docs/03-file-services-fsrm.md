@@ -19,6 +19,6 @@ Provision a centralized department file share with automated client drive mappin
 
 ## Verification Proof
 * **FSRM Quotas & Screening:**
-![Uploading 04-fsrm-quota-screening.png.png…]()
+<img width="2752" height="1536" alt="04-fsrm-quota-screening png" src="https://github.com/user-attachments/assets/8802072e-5588-4005-87e7-c0c9637688b9" />
 
 * Confirmed `S:\` mounts automatically at user logon and blocks `.exe`/`.mp4` writes with *Destination Folder Access Denied* while permitting standard office documents.
