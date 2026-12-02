@@ -1,6 +1,16 @@
 # Enterprise-Active-Directory-Windows-Server-Infrastructure-Home-Lab
+<img width="2752" height="1536" alt="Enterprise-Active-Directory-Windows-Server-Infrastructure-Home-Lab" src="https://github.com/user-attachments/assets/ef1a6ab5-2059-4c52-8a1f-02fd9f531614" />
+
 
 An on-premises **Windows Server 2022 Active Directory Domain Services (AD DS)** home lab simulating a multi-tier enterprise IT infrastructure. This project demonstrates automated identity provisioning, granular Group Policy Object (GPO) enforcement, File Server Resource Manager (FSRM) governance, Fine-Grained Password Policies (PSOs), unattended Kiosk configuration, and NTFS permission isolation.
+
+### Key Highlights
+* **Scalable Identity & Access Management (IAM):** Architected a multi-tier Organizational Unit (OU) structure (`corp.internal`) separating Users, Computers, Servers, and Global Security/Distribution groups (`GG` / `DL`) under Role-Based Access Control (RBAC) principles[cite: 2, 3].
+* **Zero-Trust Endpoint & GPO Hardening:** Engineered modular Group Policy Objects (GPOs) to lock down workstation interfaces, block unauthorized removable storage, and enforce account lockout thresholds without impacting administrative accounts.
+* **Tiered Credential Security:** Configured Fine-Grained Password Policies via Password Settings Objects (PSOs) in ADAC to enforce stricter password complexity on privileged IT administrators over standard end users.
+* **Storage Governance & NTFS Isolation:** Deployed automated SMB drive mapping (`S:\`) paired with File Server Resource Manager (FSRM) 10 GB hard quotas, active file screening, inheritance isolation, and Explicit Deny permission validation.
+* **Unattended Kiosk Security:** Hardened a dedicated kiosk terminal using Sysinternals Autologon with a non-human service account (`svc-kiosk`) while blocking interactive local sign-ins for standard employees via User Rights Assignment.
+* **PowerShell Automation:** Authored custom PowerShell scripts (`ActiveDirectory` & `GroupPolicy` modules) to audit OUs, accounts, groups, and GPO configurations into structured reports.
 
 ---
 
