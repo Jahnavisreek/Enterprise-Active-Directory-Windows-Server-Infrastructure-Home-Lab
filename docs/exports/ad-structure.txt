@@ -1,0 +1,54 @@
+====================================================================
+ACTIVE DIRECTORY ENVIRONMENT AUDIT REPORT
+Domain: corp.internal | Domain Controller: DC01-PROD.corp.internal
+Subnet: 192.168.1.0/24 | Generated via: audit-ad-environment.ps1
+====================================================================
+
+--- [1] ORGANIZATIONAL UNITS (OUs) ---
+
+Name      DistinguishedName
+----      -----------------
+INDIA     OU=INDIA,DC=corp,DC=internal
+Computers OU=Computers,OU=INDIA,DC=corp,DC=internal
+Groups    OU=Groups,OU=INDIA,DC=corp,DC=internal
+Servers   OU=Servers,OU=INDIA,DC=corp,DC=internal
+Users     OU=Users,OU=INDIA,DC=corp,DC=internal
+
+
+--- [2] ACTIVE DIRECTORY GROUPS ---
+
+Name         GroupCategory GroupScope Description
+----         ------------- ---------- -----------
+DL-All-Staff Distribution  Global     Global distribution group for All Staff
+GG-HR-Access Security      Global     Global security group for HR Access
+GG-IT-Staff  Security      Global     Global security group for IT Staff
+
+
+--- [3] DOMAIN USER ACCOUNTS (CUSTOM OUs & BUILT-IN SUMMARY) ---
+
+Name          SamAccountName Enabled Department PasswordNeverExpires
+----          -------------- ------- ---------- --------------------
+Administrator Administrator     True            False
+Guest         Guest            False            False
+krbtgt        krbtgt           False            False
+Priya Nair    pnair             True HR         False
+Rahul Sharma  rsharma           True Sales      False
+svc-kiosk     svc-kiosk         True Operations True
+Vikram Reddy  vreddy            True IT         False
+
+
+--- [4] GROUP POLICY OBJECTS (GPOs) ---
+
+DisplayName                       GpoStatus   CreationTime         ModificationTime
+-----------                       ---------   ------------         ----------------
+Block Removable Storage           AllSettingsEnabled 11/15/2026 10:12:44 AM 11/15/2026 10:18:09 AM
+Default Domain Controllers Policy AllSettingsEnabled 11/14/2026 09:05:11 AM 11/14/2026 09:05:11 AM
+Default Domain Policy             AllSettingsEnabled 11/14/2026 09:05:11 AM 11/15/2026 11:40:22 AM
+Map Shared Drive S                AllSettingsEnabled 11/15/2026 10:35:19 AM 11/15/2026 10:42:05 AM
+Restrict Control Panel & Settings AllSettingsEnabled 11/15/2026 09:48:30 AM 11/15/2026 09:55:14 AM
+```[cite: 28]
+
+### How to add it directly on GitHub:
+1. Open your repository on GitHub and click **Add file** > **Create new file**.
+2. In the file path box at the top, type `exports/ad-structure.txt` (typing `/` automatically creates the `exports` folder).
+3. Paste the content above into the editor and click **Commit changes...**.
