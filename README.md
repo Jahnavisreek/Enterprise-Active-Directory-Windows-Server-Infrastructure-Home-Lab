@@ -8,17 +8,18 @@ An on-premises **Windows Server 2022 Active Directory Domain Services (AD DS)** 
 
 ```mermaid
 graph TD
-    subgraph Virtual_Network [Internal Host-Only / NAT Lab Network]
-        DC[<b>Windows Server 2022 Domain Controller</b><br/>Roles: AD DS, DNS, File & Storage Services, FSRM<br/>Static IPv4 & Internal DNS Resolution]
-        CLIENT[<b>Windows 10/11 Enterprise Workstation</b><br/>Domain-Joined Client<br/>Primary DNS: Pointed to DC]
+    subgraph Virtual_Network ["Internal Host-Only / NAT Lab Network (192.168.1.0/24)"]
+        DC["<b>DC01-PROD.corp.internal</b><br/>Windows Server 2022 Domain Controller<br/>Roles: AD DS, DNS, File & Storage Services, FSRM<br/>Static IPv4: 192.168.1.10 | DNS: 127.0.0.1"]
+        CLIENT["<b>Domain-Joined Workstation</b><br/>Windows 10/11 Enterprise<br/>Static/DHCP IPv4: 192.168.1.50<br/>Primary DNS: 192.168.1.10"]
     end
 
-    CLIENT <-->|LDAP / Kerberos / DNS Port 53| DC
-    CLIENT <-->|SMB Drive Mapping S:\ & GPO Enforcement| DC
+    CLIENT <-->|"LDAP / Kerberos / DNS Port 53"| DC
+    CLIENT <-->|"SMB Drive Mapping S:\ & GPO Enforcement"| DC
+```
 
+---
 
 ## Core Technologies & Administrative Tools
-
 * **Directory & Identity:** Active Directory Domain Services (AD DS), Active Directory Users and Computers (ADUC), Active Directory Administrative Center (ADAC)
 * **Policy & Endpoint Management:** Group Policy Management Console (GPMC), Group Policy Preferences (GPP), User Rights Assignment
 * **Storage & Governance:** File Server Resource Manager (FSRM), SMB File Shares, Advanced NTFS Permissions & Inheritance Isolation
