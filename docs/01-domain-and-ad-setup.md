@@ -24,4 +24,4 @@ Deploy a primary Windows Server Domain Controller with **Active Directory Domain
 
 5. ## Verification Proof
 * **Screenshot:**
- ![Uploading 01-aduc-ou-structure.png.png…]()
+<img width="2752" height="1536" alt="01-aduc-ou-structure png" src="https://github.com/user-attachments/assets/832aa632-50f0-4344-b8e3-37cb274bb44e" />
