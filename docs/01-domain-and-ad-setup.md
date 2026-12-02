@@ -1,4 +1,4 @@
-```markdown
+
 # Module 01: Core Active Directory & Domain Setup
 
 ## Objective
