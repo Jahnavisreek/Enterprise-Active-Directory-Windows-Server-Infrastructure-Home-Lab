@@ -20,6 +20,6 @@ Because standard domain GPOs only support one password policy per domain, **Pass
 
 ## Verification Proof
 * **ADAC PSO Configuration:**
-* ![Uploading 05-adac-fine-grained-pso.png.png…]()
+ ![Uploading 05-adac-fine-grained-pso.png.png…]()
 
 * Verified account lockout triggers on the client login screen after 3 failed password attempts and clears upon administrative unlock in ADUC.
