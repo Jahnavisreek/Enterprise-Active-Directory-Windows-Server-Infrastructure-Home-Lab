@@ -19,7 +19,7 @@ graph TD
 
 ---
 
-##Core Technologies & Administrative Tools
+## Core Technologies & Administrative Tools
 Directory & Identity: Active Directory Domain Services (AD DS), Active Directory Users and Computers (ADUC), Active Directory Administrative Center (ADAC)
 
 Policy & Endpoint Management: Group Policy Management Console (GPMC), Group Policy Preferences (GPP), User Rights Assignment
@@ -29,7 +29,8 @@ Storage & Governance: File Server Resource Manager (FSRM), SMB File Shares, Adva
 Endpoint Security & Utilities: Fine-Grained Password Settings Objects (PSOs), Sysinternals Autologon, PowerShell (ActiveDirectory & GroupPolicy modules)
 
 ---
-##Repositary Structure
+
+## Repository Structure
 windows-server-ad-homelab/
 ├── README.md                        # Project overview, architecture & visual verification
 ├── docs/
