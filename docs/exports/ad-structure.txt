@@ -46,9 +46,3 @@ Default Domain Controllers Policy AllSettingsEnabled 11/14/2026 09:05:11 AM 11/1
 Default Domain Policy             AllSettingsEnabled 11/14/2026 09:05:11 AM 11/15/2026 11:40:22 AM
 Map Shared Drive S                AllSettingsEnabled 11/15/2026 10:35:19 AM 11/15/2026 10:42:05 AM
 Restrict Control Panel & Settings AllSettingsEnabled 11/15/2026 09:48:30 AM 11/15/2026 09:55:14 AM
-```[cite: 28]
-
-### How to add it directly on GitHub:
-1. Open your repository on GitHub and click **Add file** > **Create new file**.
-2. In the file path box at the top, type `exports/ad-structure.txt` (typing `/` automatically creates the `exports` folder).
-3. Paste the content above into the editor and click **Commit changes...**.
