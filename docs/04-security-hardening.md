@@ -19,5 +19,7 @@ Because standard domain GPOs only support one password policy per domain, **Pass
 | **PSO-Standard-Users** | `2` | `12 characters` | `Domain-Employees` (Global Security Group) | Balances security and usability for day-to-day staff. |
 
 ## Verification Proof
-* **ADAC PSO Configuration:** 
+* **ADAC PSO Configuration:**
+* ![Uploading 05-adac-fine-grained-pso.png.png…]()
+
 * Verified account lockout triggers on the client login screen after 3 failed password attempts and clears upon administrative unlock in ADUC.
