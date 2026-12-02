@@ -5,7 +5,7 @@
 An on-premises **Windows Server 2022 Active Directory Domain Services (AD DS)** home lab simulating a multi-tier enterprise IT infrastructure. This project demonstrates automated identity provisioning, granular Group Policy Object (GPO) enforcement, File Server Resource Manager (FSRM) governance, Fine-Grained Password Policies (PSOs), unattended Kiosk configuration, and NTFS permission isolation.
 
 ### Key Highlights
-* **Scalable Identity & Access Management (IAM):** Architected a multi-tier Organizational Unit (OU) structure (`corp.internal`) separating Users, Computers, Servers, and Global Security/Distribution groups (`GG` / `DL`) under Role-Based Access Control (RBAC) principles[cite: 2, 3].
+* **Scalable Identity & Access Management (IAM):** Architected a multi-tier Organizational Unit (OU) structure (`corp.internal`) separating Users, Computers, Servers, and Global Security/Distribution groups (`GG` / `DL`) under Role-Based Access Control (RBAC) principles.
 * **Zero-Trust Endpoint & GPO Hardening:** Engineered modular Group Policy Objects (GPOs) to lock down workstation interfaces, block unauthorized removable storage, and enforce account lockout thresholds without impacting administrative accounts.
 * **Tiered Credential Security:** Configured Fine-Grained Password Policies via Password Settings Objects (PSOs) in ADAC to enforce stricter password complexity on privileged IT administrators over standard end users.
 * **Storage Governance & NTFS Isolation:** Deployed automated SMB drive mapping (`S:\`) paired with File Server Resource Manager (FSRM) 10 GB hard quotas, active file screening, inheritance isolation, and Explicit Deny permission validation.
