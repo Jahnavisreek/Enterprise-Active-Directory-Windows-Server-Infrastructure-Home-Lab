@@ -55,7 +55,8 @@ windows-server-ad-homelab/
     └── 07-ntfs-explicit-deny.png
 ---
 
-```text
+---
+
 ## Lab Implementation & Verification Proof
 
 ### 1. Core Active Directory & Organizational Unit Architecture
