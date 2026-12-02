@@ -17,7 +17,7 @@ graph TD
     CLIENT <-->|SMB Drive Mapping S:\ & GPO Enforcement| DC
 
 
----
+
 
 ## Core Technologies & Administrative Tools
 Directory & Identity: Active Directory Domain Services (AD DS), Active Directory Users and Computers (ADUC), Active Directory Administrative Center (ADAC)
