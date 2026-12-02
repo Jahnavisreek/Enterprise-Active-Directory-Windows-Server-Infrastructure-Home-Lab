@@ -21,3 +21,7 @@ Deploy a primary Windows Server Domain Controller with **Active Directory Domain
 4. **Client Domain Join & DNS Verification:**
    * Pointed the Windows Enterprise Client's primary DNS server to the DC's static IPv4 address.
    * Verified forward DNS resolution via `nslookup` and joined the workstation to the domain.
+
+5. ## Verification Proof
+* **Screenshot:**
+ ![Uploading 01-aduc-ou-structure.png.png…]()
