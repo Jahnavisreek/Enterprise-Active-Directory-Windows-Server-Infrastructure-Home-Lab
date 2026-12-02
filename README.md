@@ -1,6 +1,7 @@
 # Enterprise-Active-Directory-Windows-Server-Infrastructure-Home-Lab
 <img width="2752" height="1536" alt="Enterprise-Active-Directory-Windows-Server-Infrastructure-Home-Lab" src="https://github.com/user-attachments/assets/ef1a6ab5-2059-4c52-8a1f-02fd9f531614" />
 
+---
 
 An on-premises **Windows Server 2022 Active Directory Domain Services (AD DS)** home lab simulating a multi-tier enterprise IT infrastructure. This project demonstrates automated identity provisioning, granular Group Policy Object (GPO) enforcement, File Server Resource Manager (FSRM) governance, Fine-Grained Password Policies (PSOs), unattended Kiosk configuration, and NTFS permission isolation.
 
