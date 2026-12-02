@@ -16,6 +16,7 @@ graph TD
     CLIENT <-->|LDAP / Kerberos / DNS Port 53| DC
     CLIENT <-->|SMB Drive Mapping S:\ & GPO Enforcement| DC
 
+
 ---
 
 ##Core Technologies & Administrative Tools
