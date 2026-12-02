@@ -55,18 +55,19 @@ windows-server-ad-homelab/
     └── 07-ntfs-explicit-deny.png
 ---
 
+```text
 ## Lab Implementation & Verification Proof
 
 ### 1. Core Active Directory & Organizational Unit Architecture
 * **Objective:** Build a scalable, non-flat OU hierarchy separating Users, Computers, Servers, and Security/Distribution groups rather than relying on default containers.
-* **Documentation:** [docs/01-domain-and-ad-setup.md](docs/01-domain-and-ad-setup.md)
+* **Documentation:** 
 * **Verification:**
 
 ![ADUC OU Structure](<img width="2752" height="1536" alt="01-aduc-ou-structure png" src="https://github.com/user-attachments/assets/6ba3d23a-f548-4cdb-8f7b-e5bae980094f" />)
 
 ### 2. Group Policy Deployment & Endpoint Hardening
 * **Objective:** Link targeted GPOs to specific OUs to enforce workstation restrictions (blocking Control Panel access and removable storage) without impacting administrative accounts.
-* **Documentation:** [docs/02-gpo-implementation.md](docs/02-gpo-implementation.md)
+* **Documentation:** 
 * **Verification:**
 
 ![GPMC Linked GPOs](<img width="2752" height="1536" alt="02-gpmc-linked-gpos png" src="https://github.com/user-attachments/assets/b167326b-e0bf-4cb3-823a-325e4b026048" />
@@ -76,7 +77,7 @@ windows-server-ad-homelab/
 
 ### 3. File Services, Automated Drive Mapping & FSRM Governance
 * **Objective:** Provision an automated `S:\` (Shared) network drive via GPO Preferences while enforcing a 10 GB hard storage quota (80% warning threshold) and active File Screening against unauthorized executables and media files.
-* **Documentation:** [docs/03-file-services-fsrm.md](docs/03-file-services-fsrm.md)
+* **Documentation:** 
 * **Verification:**
 
 ![File Sharing & File Server Resource Manager] (<img width="2752" height="1536" alt="File Sharing   File Server Resource Manager" src="https://github.com/user-attachments/assets/5eec16b8-7962-4a65-be2e-e6475eb1db30" />)
@@ -86,7 +87,7 @@ windows-server-ad-homelab/
 
 ### 4. Security Hardening & Fine-Grained Password Policies (PSOs)
 * **Objective:** Configure domain-wide password complexity and a 3-attempt account lockout policy, supplemented by tiered Password Settings Objects (PSOs) in ADAC applying stricter rules to IT Admins (Precedence: `1`) versus standard users (Precedence: `2`).
-* **Documentation:** [docs/04-security-hardening.md](docs/04-security-hardening.md)
+* **Documentation:**
 * **Verification:**
 
 ![Account Lockout Verification on Client] (<img width="512" height="286" alt="Account Lockout Verification on Client" src="https://github.com/user-attachments/assets/91ea96b1-5080-4cf3-b5a5-f0b4420730e1" />)
@@ -95,7 +96,7 @@ windows-server-ad-homelab/
 
 ### 5. Service Accounts & Unattended Kiosk Terminal Setup
 * **Objective:** Isolate non-human service accounts in a dedicated OU, configure Sysinternals Autologon for unattended kiosk operation, and enforce `Deny log on locally` User Rights Assignments for unauthorized employees.
-* **Documentation:** [docs/05-kiosk-service-account.md](docs/05-kiosk-service-account.md)
+* **Documentation:** 
 * **Verification:**
 ![Sysinternals AutoLogon & Interacative Logon Restriction] (<img width="2752" height="1536" alt="05-Sysinternals-Autologon-Interactive-Logon-Restriction" src="https://github.com/user-attachments/assets/2cdd9bb4-8473-4703-b0c0-e5d8e8be79a5" />)
 ![Kiosk Logon Denied](<img width="2752" height="1536" alt="06-kiosk-logon-denied png" src="https://github.com/user-attachments/assets/705b26d0-4917-41d6-98a4-e0a2607c9b7b" />
@@ -103,7 +104,7 @@ windows-server-ad-homelab/
 
 ### 6. Advanced NTFS Permissions & Inheritance Isolation
 * **Objective:** Disable permission inheritance on sensitive directories (`Project`), strip broad default groups (`Everyone`), and verify NTFS Explicit Deny precedence (`Confidential` vs. `Materials`) via live user testing.
-* **Documentation:** [docs/06-advanced-ntfs-lab.md](docs/06-advanced-ntfs-lab.md)
+* **Documentation:** 
 * **Verification:**
 
 ![Advanced NTFS Permissions & Inheritance Isolation] (<img width="2752" height="1536" alt="07 1-advanced-ntfs-permissions-Inheritance-Isolation png" src="https://github.com/user-attachments/assets/835bac38-7a28-47b4-a794-5cc9ed1e1133" />)
