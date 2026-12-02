@@ -16,7 +16,15 @@ graph TD
     CLIENT <-->|"LDAP / Kerberos / DNS Port 53"| DC
     CLIENT <-->|"SMB Drive Mapping S:\ & GPO Enforcement"| DC
 ```
+## Skills & Technologies Demonstrated
 
+* **Active Directory Users & Computers (ADUC):** Designed a structured Organizational Unit (OU) hierarchy, managed domain user/computer lifecycle, and administered Global Security Groups (`GG`) and Distribution Lists (`DL`).
+* **Active Directory Administrative Center (ADAC):** Configured tiered Fine-Grained Password Policies using Password Settings Objects (PSOs) with precedence rules for privileged vs. standard accounts.
+* **Group Policy Management Console (GPMC):** Authored, linked, and enforced targeted GPOs for workstation hardening, Control Panel/removable storage restrictions, and automated network drive mapping via Group Policy Preferences (GPP).
+* **File Server Resource Manager (FSRM):** Implemented directory-level hard storage quotas with warning thresholds and active File Screening policies to block unauthorized file types.
+* **NTFS & SMB Permissions:** Configured secure SMB file shares, isolated permission inheritance on sensitive directories, and validated Explicit Deny precedence over inherited Allow permissions.
+* **Sysinternals Suite:** Deployed Sysinternals Autologon to configure secure, unattended kiosk workstation sign-ins alongside User Rights Assignment restrictions.
+* **PowerShell (`ActiveDirectory` & `GroupPolicy` Modules):** Automated domain environment auditing, OU/user/group reporting, and GPO verification workflows.
 ---
 
 ## Core Technologies & Administrative Tools
