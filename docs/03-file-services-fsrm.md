@@ -16,3 +16,9 @@ Provision a centralized department file share with automated client drive mappin
    * Configured an **80% warning threshold** to trigger administrative alerts before capacity is reached.
 3. **FSRM Active File Screening:**
    * Created an **Active Screening** policy blocking **Audio and Video Files** and **Executable Files** (`.exe`, `.bat`, `.mp4`, `.mp3`).
+
+## Verification Proof
+* **FSRM Quotas & Screening:**
+![Uploading 04-fsrm-quota-screening.png.png…]()
+
+* Confirmed `S:\` mounts automatically at user logon and blocks `.exe`/`.mp4` writes with *Destination Folder Access Denied* while permitting standard office documents.
